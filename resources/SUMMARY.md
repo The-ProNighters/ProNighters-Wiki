@@ -11,7 +11,10 @@
     * [b. Leveling Roles](guides/discord-server/2.-role-info/b.-leveling-roles.md)
     * [c. Discontinued Roles](guides/discord-server/2.-role-info/c.-discontinued-roles.md)
   * [3. Channel Info](guides/discord-server/3.-channel-info.md)
-  * [4. Bot Commands](guides/discord-server/4.-bot-commands.md)
+
+## Bot Guides
+* [Ballsdex](bot-guides/ballsdex.md)
+* [Doge Bot 1000](bot-guides/doge-bot-1000.md)
 
 ## Tutorials
 
